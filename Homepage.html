@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SHARE — Peer-to-Peer Storage in Alexandria</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-white text-slate-900 font-sans antialiased">
+
+  <!-- Top Navigation Bar (same navbar as Search Results & Checkout) -->
+  <header class="bg-[#517ca9] text-white">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 h-16 flex items-center justify-between">
+      <a href="home.html" class="flex h-10 items-center select-none" aria-label="SHARE home">
+        <img src="./f966a29c-17e0-4f16-a33e-b84962b51a32.png" alt="SHARE" class="h-9 w-auto object-contain" />
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+        <a href="index.html" class="hover:text-white/80 transition">Find Storage</a>
+        <a href="storage-details.html" class="hover:text-white/80 transition">List Your Space</a>
+        <a href="#how-it-works" class="hover:text-white/80 transition">How It Works</a>
+        <a href="#help" class="hover:text-white/80 transition">Help</a>
+        <span class="h-4 w-px bg-white/40" aria-hidden="true"></span>
+        <a href="#signup" class="bg-white text-[#234266] px-4 py-1.5 rounded-md font-semibold hover:bg-slate-100 transition shadow-sm">
+          Sign up
+        </a>
+        <a href="#login" class="hover:text-white/80 transition font-medium">Log in</a>
+      </nav>
+
+      <!-- Mobile menu links -->
+      <nav class="flex md:hidden items-center gap-3 text-xs font-medium">
+        <a href="search-results.html" class="hover:text-white/80">Find Storage</a>
+        <a href="#signup" class="bg-white text-[#234266] px-3 py-1 rounded font-semibold">Sign up</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bg-[#e8f5c8]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-20 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <!-- Left Copy & Search Pill -->
+      <div class="lg:col-span-6">
+        <h1 class="text-4xl sm:text-5xl font-extrabold text-[#12334f] leading-[1.1] tracking-tight">
+          Store more. Spend less. Right in your neighborhood.
+        </h1>
+        <p class="mt-4 text-sm sm:text-base text-[#2f4b63] max-w-lg leading-relaxed">
+          SHARE connects people who need storage with neighbors who have space to spare. Safe, affordable, and just around the corner.
+        </p>
+
+        <!-- Search Form -->
+        <form action="Search results page.html" method="get" class="mt-7 bg-white rounded-full shadow-md p-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-2 max-w-xl">
+          <div class="flex-1 px-4 py-1.5">
+            <label for="location" class="block text-[10px] font-bold uppercase tracking-wider text-slate-400">Location</label>
+            <input id="location" name="where" type="text" value="Alexandria, Egypt" placeholder="City or district" class="w-full text-xs sm:text-sm font-semibold text-slate-800 bg-transparent focus:outline-none" />
+          </div>
+          <span class="hidden sm:block h-7 w-px bg-slate-200" aria-hidden="true"></span>
+          <div class="flex-1 px-4 py-1.5">
+            <label for="cargo" class="block text-[10px] font-bold uppercase tracking-wider text-slate-400">Cargo</label>
+            <input id="cargo" name="what" type="text" value="Household &amp; Boxes" placeholder="What are you storing?" class="w-full text-xs sm:text-sm font-semibold text-slate-800 bg-transparent focus:outline-none" />
+          </div>
+          <button type="submit" class="bg-[#82c99b] hover:bg-[#6eb988] text-[#12334f] font-bold text-xs sm:text-sm px-6 py-3 rounded-full transition shrink-0">
+            Search
+          </button>
+        </form>
+      </div>
+
+      <!-- Right Visual Card -->
+      <div class="lg:col-span-6 flex justify-center lg:justify-end">
+        <div class="relative w-full max-w-md aspect-[4/3] rounded-3xl overflow-hidden bg-[#46828e] shadow-xl">
+          <!-- Decorative circles -->
+          <div class="absolute -top-10 -right-10 w-44 h-44 rounded-full bg-[#82c99b]/80"></div>
+          <div class="absolute -bottom-8 -left-8 w-28 h-28 rounded-full bg-[#12334f]/40"></div>
+          <!-- Image -->
+          <img
+            src="images/0f02530f-d0a3-4aa0-a946-be2550bd982c.jpg"
+            alt="Organized neighborhood storage space"
+            class="absolute inset-0 w-full h-full object-cover mix-blend-normal opacity-95"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why SHARE Section -->
+  <section class="py-16 lg:py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <p class="text-[11px] font-bold uppercase tracking-widest text-[#517ca9]">Why SHARE</p>
+        <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold text-[#12334f]">
+          Egypt's peer-to-peer storage marketplace
+        </h2>
+        <p class="mt-2 text-sm text-slate-500">
+          The space you need, from neighbors you can trust, at local prices.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <article class="border border-slate-200 rounded-2xl p-6 hover:shadow-md transition bg-white">
+          <div class="w-10 h-10 rounded-full bg-[#e8f5c8] text-[#12334f] font-extrabold text-xs flex items-center justify-center mb-4">
+            01
+          </div>
+          <h3 class="text-sm font-bold text-[#12334f]">Egypt's P2P Storage</h3>
+          <p class="mt-2 text-xs text-slate-500 leading-relaxed">
+            Community-driven storage across Egypt connecting neighbors who have space to spare.
+          </p>
+        </article>
+
+        <article class="border border-slate-200 rounded-2xl p-6 hover:shadow-md transition bg-white">
+          <div class="w-10 h-10 rounded-full bg-[#e8f5c8] text-[#12334f] font-extrabold text-xs flex items-center justify-center mb-4">
+            02
+          </div>
+          <h3 class="text-sm font-bold text-[#12334f]">Hyper-Local Neighborhood Access</h3>
+          <p class="mt-2 text-xs text-slate-500 leading-relaxed">
+            Find storage spaces right in your district so your belongings are always close by.
+          </p>
+        </article>
+
+        <article class="border border-slate-200 rounded-2xl p-6 hover:shadow-md transition bg-white">
+          <div class="w-10 h-10 rounded-full bg-[#e8f5c8] text-[#12334f] font-extrabold text-xs flex items-center justify-center mb-4">
+            03
+          </div>
+          <h3 class="text-sm font-bold text-[#12334f]">Smart Local Pricing</h3>
+          <p class="mt-2 text-xs text-slate-500 leading-relaxed">
+            Clear monthly rates that are typically lower than traditional self-storage facilities.
+          </p>
+        </article>
+
+        <article class="border border-slate-200 rounded-2xl p-6 hover:shadow-md transition bg-white">
+          <div class="w-10 h-10 rounded-full bg-[#e8f5c8] text-[#12334f] font-extrabold text-xs flex items-center justify-center mb-4">
+            04
+          </div>
+          <h3 class="text-sm font-bold text-[#12334f]">Community Trust</h3>
+          <p class="mt-2 text-xs text-slate-500 leading-relaxed">
+            Identity-verified hosts, secure online checkout, and clear booking guidelines.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section id="how-it-works" class="bg-[#163653] text-white py-16 lg:py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <p class="text-[11px] font-bold uppercase tracking-widest text-[#82c99b]">How It Works</p>
+        <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold">
+          Storage made simple, for everyone
+        </h2>
+        <p class="mt-2 text-sm text-slate-300">
+          Whether you need space or have space to spare, SHARE keeps it easy.
+        </p>
+
+        <!-- Toggle Pills (CSS visual only) -->
+        <div class="mt-6 inline-flex items-center gap-2">
+          <span class="bg-[#82c99b] text-[#12334f] text-xs font-bold px-5 py-2 rounded-full">
+            For Renters
+          </span>
+          <a href="storage-details.html" class="border border-white/30 text-white hover:bg-white/10 text-xs font-semibold px-5 py-2 rounded-full transition">
+            For Providers
+          </a>
+        </div>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <article class="bg-white text-slate-900 rounded-2xl p-6 shadow-sm">
+          <div class="w-8 h-8 rounded-full bg-[#e8f5c8] text-[#12334f] font-extrabold text-xs flex items-center justify-center mb-4">
+            1
+          </div>
+          <h3 class="text-base font-bold text-[#12334f]">Search Space</h3>
+          <p class="mt-2 text-xs text-slate-500 leading-relaxed">
+            Browse verified storage listings around your district, size, and budget.
+          </p>
+        </article>
+
+        <article class="bg-white text-slate-900 rounded-2xl p-6 shadow-sm">
+          <div class="w-8 h-8 rounded-full bg-[#e8f5c8] text-[#12334f] font-extrabold text-xs flex items-center justify-center mb-4">
+            2
+          </div>
+          <h3 class="text-base font-bold text-[#12334f]">Book &amp; Pay</h3>
+          <p class="mt-2 text-xs text-slate-500 leading-relaxed">
+            Reserve your space and pay securely on SHARE with transparent pricing.
+          </p>
+        </article>
+
+        <article class="bg-white text-slate-900 rounded-2xl p-6 shadow-sm">
+          <div class="w-8 h-8 rounded-full bg-[#e8f5c8] text-[#12334f] font-extrabold text-xs flex items-center justify-center mb-4">
+            3
+          </div>
+          <h3 class="text-base font-bold text-[#12334f]">Store Belongings</h3>
+          <p class="mt-2 text-xs text-slate-500 leading-relaxed">
+            Drop off your belongings and enjoy safe, convenient neighborhood access.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Spaces Section -->
+  <section class="py-16 lg:py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <p class="text-[11px] font-bold uppercase tracking-widest text-[#517ca9]">Featured Spaces</p>
+        <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold text-[#12334f]">
+          Storage near you, in every district
+        </h2>
+        <p class="mt-2 text-sm text-slate-500">
+          Browse a few of the spaces neighbors are sharing right now.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <a href="storage-details.html" class="group border border-slate-200 rounded-2xl overflow-hidden hover:shadow-md transition bg-white">
+          <div class="h-36 bg-[#82c99b]/40 overflow-hidden">
+            <img src="images/WhatsApp Image 2026-12-17 at 11.46.04 PM (1).jpeg" alt="Smouha storage unit" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="p-4">
+            <h3 class="text-sm font-bold text-[#12334f]">Smouha</h3>
+            <p class="text-xs text-slate-500 mt-1">15 m² &middot; 1,200 EGP/month</p>
+          </div>
+        </a>
+
+        <a href="search-results.html" class="group border border-slate-200 rounded-2xl overflow-hidden hover:shadow-md transition bg-white">
+          <div class="h-36 bg-[#82c99b]/40 overflow-hidden">
+            <img src="images/WhatsApp Image 2026-12-17 at 11.46.04 PM (4).jpeg" alt="Sidi Gaber storage unit" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="p-4">
+            <h3 class="text-sm font-bold text-[#12334f]">Sidi Gaber</h3>
+            <p class="text-xs text-slate-500 mt-1">24 m² &middot; 1,600 EGP/month</p>
+          </div>
+        </a>
+
+        <a href="search-results.html" class="group border border-slate-200 rounded-2xl overflow-hidden hover:shadow-md transition bg-white">
+          <div class="h-36 bg-[#82c99b]/40 overflow-hidden">
+            <img src="images/WhatsApp Image 2026-12-17 at 11.46.04 PM (5).jpeg" alt="Stanley storage unit" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="p-4">
+            <h3 class="text-sm font-bold text-[#12334f]">Stanley</h3>
+            <p class="text-xs text-slate-500 mt-1">10 m² &middot; 900 EGP/month</p>
+          </div>
+        </a>
+
+        <a href="search-results.html" class="group border border-slate-200 rounded-2xl overflow-hidden hover:shadow-md transition bg-white">
+          <div class="h-36 bg-[#82c99b]/40 overflow-hidden">
+            <img src="images/WhatsApp Image 2026-12-17 at 11.46.04 PM.jpeg" alt="Mamoura storage unit" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+          </div>
+          <div class="p-4">
+            <h3 class="text-sm font-bold text-[#12334f]">Mamoura</h3>
+            <p class="text-xs text-slate-500 mt-1">20 m² &middot; 1,800 EGP/month</p>
+          </div>
+        </a>
+      </div>
+
+      <!-- Pagination Dots (Visual) -->
+      <div class="mt-8 flex items-center justify-center gap-3">
+        <span class="w-7 h-7 rounded-full border border-slate-200 flex items-center justify-center text-slate-400 text-xs">&lsaquo;</span>
+        <span class="w-2 h-2 rounded-full bg-[#12334f]"></span>
+        <span class="w-2 h-2 rounded-full bg-slate-300"></span>
+        <span class="w-2 h-2 rounded-full bg-slate-300"></span>
+        <span class="w-2 h-2 rounded-full bg-slate-300"></span>
+        <span class="w-7 h-7 rounded-full border border-slate-200 flex items-center justify-center text-slate-400 text-xs">&rsaquo;</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Community Reviews Section -->
+  <section class="bg-[#e8f5c8] py-16 lg:py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <p class="text-[11px] font-bold uppercase tracking-widest text-[#46828e]">Trusted by Members</p>
+        <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold text-[#12334f]">
+          Reviews from our community
+        </h2>
+        <p class="mt-2 text-sm text-[#2f4b63]">
+          Real feedback from people who store and host with SHARE.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <article class="bg-white rounded-2xl p-6 shadow-sm">
+          <p class="text-amber-500 text-xs tracking-wider mb-3">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+          <p class="text-xs text-slate-600 leading-relaxed">
+            &ldquo;Super easy to find a clean room near my apartment in Smouha. Saved so much compared to a warehouse.&rdquo;
+          </p>
+          <div class="mt-5 flex items-center gap-3">
+            <span class="w-8 h-8 rounded-full bg-[#46828e] text-white text-xs font-bold flex items-center justify-center">N</span>
+            <div>
+              <p class="text-xs font-bold text-[#12334f]">Nouran A.</p>
+              <p class="text-[10px] text-slate-400">Smouha renter</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-2xl p-6 shadow-sm">
+          <p class="text-amber-500 text-xs tracking-wider mb-3">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+          <p class="text-xs text-slate-600 leading-relaxed">
+            &ldquo;Renting out my spare room in Sidi Gaber was straightforward and safe. Communication with renters is seamless.&rdquo;
+          </p>
+          <div class="mt-5 flex items-center gap-3">
+            <span class="w-8 h-8 rounded-full bg-[#46828e] text-white text-xs font-bold flex items-center justify-center">O</span>
+            <div>
+              <p class="text-xs font-bold text-[#12334f]">Omar K.</p>
+              <p class="text-[10px] text-slate-400">Space host</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-2xl p-6 shadow-sm">
+          <p class="text-amber-500 text-xs tracking-wider mb-3">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+          <p class="text-xs text-slate-600 leading-relaxed">
+            &ldquo;Fast booking and verified hosts gave me peace of mind when storing my furniture between moves.&rdquo;
+          </p>
+          <div class="mt-5 flex items-center gap-3">
+            <span class="w-8 h-8 rounded-full bg-[#46828e] text-white text-xs font-bold flex items-center justify-center">M</span>
+            <div>
+              <p class="text-xs font-bold text-[#12334f]">Maya S.</p>
+              <p class="text-[10px] text-slate-400">Stanley renter</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="help" class="bg-[#163653] text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid grid-cols-1 md:grid-cols-12 gap-10">
+      <!-- Brand & Newsletter -->
+      <div class="md:col-span-5">
+        <a href="home.html" class="inline-block text-xl font-extrabold tracking-tight">SHARE</a>
+        <p class="mt-2 text-xs text-slate-300 max-w-xs leading-relaxed">
+          Smart peer-to-peer storage solutions right in your neighborhood. Safe, simple, and affordable.
+        </p>
+        <p class="mt-5 text-[11px] font-bold text-white">Newsletter Subscription</p>
+        <form action="#" method="post" class="mt-2 flex flex-col sm:flex-row gap-2 max-w-sm">
+          <input type="email" placeholder="Your email address" class="flex-1 bg-white text-slate-800 placeholder-slate-400 text-xs rounded-full px-4 py-2.5 focus:outline-none" />
+          <button type="submit" class="bg-[#82c99b] hover:bg-[#6eb988] text-[#12334f] text-xs font-bold px-5 py-2.5 rounded-full transition">
+            Subscribe
+          </button>
+        </form>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="md:col-span-4">
+        <h3 class="text-xs font-bold text-white mb-3">Quick Links</h3>
+        <ul class="space-y-2 text-xs text-slate-300">
+          <li><a href="home.html" class="hover:text-white transition">Home</a></li>
+          <li><a href="search-results.html" class="hover:text-white transition">Find Storage</a></li>
+          <li><a href="storage-details.html" class="hover:text-white transition">List Your Space</a></li>
+          <li><a href="#how-it-works" class="hover:text-white transition">How It Works</a></li>
+          <li><a href="checkout.html" class="hover:text-white transition">Checkout</a></li>
+        </ul>
+      </div>
+
+      <!-- Social -->
+      <div class="md:col-span-3">
+        <h3 class="text-xs font-bold text-white mb-3">Follow us</h3>
+        <div class="flex items-center gap-3">
+          <a href="#" aria-label="Facebook" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-xs font-bold transition">f</a>
+          <a href="#" aria-label="Twitter" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-xs font-bold transition">t</a>
+          <a href="#" aria-label="Instagram" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-xs font-bold transition">in</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="border-t border-white/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] text-slate-400">
+        <p>&copy; 2026 SHARE. All rights reserved.</p>
+        <div class="flex gap-5">
+          <a href="#" class="hover:text-white transition">Terms of Service</a>
+          <a href="#" class="hover:text-white transition">Privacy Policy</a>
+          <a href="#" class="hover:text-white transition">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

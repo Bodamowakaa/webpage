@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SHARE – Find Storage</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#eaf2f9] text-slate-800 min-h-screen flex flex-col">
+
+<!-- ================= Navbar ================= -->
+<header class="bg-[#1d5fa8] text-white">
+  <nav class="flex items-center px-4 py-2">
+    <a href="#">
+      <img src="./f966a29c-17e0-4f16-a33e-b84962b51a32.png" alt="SHARE" class="logo-nav">
+    </a>
+    <ul class="nav-links hidden md:flex items-center gap-8 font-bold text-sm">
+      <li><a href="index.html" class="hover:underline">Find Storage</a></li>
+      <li><a href="Storage details.html" class="hover:underline">List Your Space</a></li>
+      <li><a href="#" class="hover:underline">How It Works</a></li>
+      <li><a href="#" class="hover:underline">Help</a></li>
+    </ul>
+    <div class="flex items-center gap-4 text-sm font-bold ml-auto md:ml-0">
+      <a href="#" class="bg-white text-[#1d5fa8] px-4 py-1.5 rounded-lg hover:bg-[#e3eef8]">Sign Up</a>
+      <a href="#" class="hover:underline">Log In</a>
+    </div>
+  </nav>
+</header>
+
+<main class="flex-1 w-full max-w-6xl mx-auto px-6 py-12">
+
+  <!-- ================= Heading ================= -->
+  <section class="text-center mb-10">
+    <h1 class="text-3xl md:text-4xl font-extrabold">What are you planning to store?</h1>
+    <p class="mt-2 text-sm font-bold text-slate-600">Select your cargo type to find the perfect storage space for your needs</p>
+  </section>
+
+  <!-- ================= Cargo type cards ================= -->
+  <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+    <button class="cargo-card">
+      <span class="cargo-img"><img src="images/99b6800f-5b92-40d0-be11-836250326cbf.jpg" alt="Boxes & Packages"></span>
+      <span class="cargo-label">Boxes &amp; Packages</span>
+    </button>
+
+    <button class="cargo-card">
+      <span class="cargo-img"><img src="images/9cbba793-a4c5-426a-b59d-875d2383eccf.jpg" alt="Household Items"></span>
+      <span class="cargo-label">Household Items</span>
+    </button>
+
+    <button class="cargo-card">
+      <span class="cargo-img"><img src="images/a0de8604-682c-4af0-84b5-6782aa77998e.jpg" alt="Furniture"></span>
+      <span class="cargo-label">Furniture</span>
+    </button>
+
+    <button class="cargo-card">
+      <span class="cargo-img"><img src="images/fad92aa9-57b5-4f20-aa83-9257067d1419.jpg" alt="Vehicle Storage"></span>
+      <span class="cargo-label">Vehicle Storage</span>
+    </button>
+
+    <button class="cargo-card">
+      <span class="cargo-img"><img src="images/a08063e8-56a2-467d-b69e-a603e0407c95.jpg" alt="Student Moving & Storage"></span>
+      <span class="cargo-label">Student Moving &amp; Storage</span>
+    </button>
+
+    <button class="cargo-card">
+      <span class="cargo-img"><img src="images/79cb043b-b147-42af-b732-e9c8c33fc45c.jpg" alt="Commercial"></span>
+      <span class="cargo-label">Commercial</span>
+    </button>
+
+  </section>
+
+  <!-- ================= Oversized Items ================= -->
+  <a href="#" class="mt-8 flex flex-col sm:flex-row items-stretch bg-white/80 border-2 border-slate-300 rounded-2xl overflow-hidden shadow-md hover:shadow-lg transition-shadow">
+    <div class="sm:w-64 h-44 sm:h-auto shrink-0 bg-slate-200">
+      <img src="images/Gemini_Generated_Image_wpgab8wpgab8wpga.png" alt="Oversized Items" class="banner-img">
+    </div>
+    <div class="flex-1 p-6 flex flex-col justify-between">
+      <div>
+        <h2 class="text-xl font-extrabold">Oversized Items</h2>
+        <p class="mt-2 text-sm text-slate-600 max-w-xl">Find the right storage solution for your oversized belongings, including large furniture, household appliances, and bulky equipment. Explore available spaces that offer the capacity, security, and flexibility you need.</p>
+      </div>
+      <span class="mt-4 self-end text-sm font-bold text-[#1d5fa8]">Explore Oversized Storage →</span>
+    </div>
+  </a>
+
+  <!-- ================= Estimate Your Storage Space ================= -->
+  <section class="mt-8 bg-white/70 border-2 border-slate-300 rounded-2xl p-6 md:p-8 shadow-md">
+    <h2 class="text-lg font-extrabold">Estimate Your Storage Space</h2>
+    <p class="text-sm text-slate-600 mt-1">Enter your item's dimensions to get an estimated storage volume.</p>
+
+    <div class="mt-5 grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-2xl">
+      <label class="text-sm font-bold">Height (cm)
+        <input id="h" type="number" min="0" placeholder="Enter Height" class="dim">
+      </label>
+      <label class="text-sm font-bold">Width (cm)
+        <input id="w" type="number" min="0" placeholder="Enter Width" class="dim">
+      </label>
+      <label class="text-sm font-bold">Length (cm)
+        <input id="l" type="number" min="0" placeholder="Enter Length" class="dim">
+      </label>
+    </div>
+
+    <div class="mt-5 max-w-xl border-2 border-[#1d5fa8] rounded-xl bg-[#e3eef8] px-5 py-3">
+      <p class="font-extrabold">Calculate Volume</p>
+      <p class="text-sm"><span id="vol" class="font-bold">0.00 m³</span></p>
+      <p class="text-xs text-slate-600">This is the estimated volume based on your dimensions.</p>
+    </div>
+
+    <div class="mt-6 max-w-xl">
+      <h3 class="font-extrabold">Prefer to enter the volume manually?</h3>
+      <p class="text-xs text-slate-600">Enter your estimated storage volume directly</p>
+      <input id="manual" type="number" min="0" step="0.01" placeholder="Enter Volume (m³)" class="dim">
+    </div>
+  </section>
+
+  <!-- ================= Need to store something else ================= -->
+  <section class="mt-10">
+    <h2 class="font-extrabold text-[#1d5fa8]">Need to store something else?</h2>
+    <div class="relative mt-3">
+      <svg class="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" placeholder="Search for another item" class="w-full rounded-lg border border-slate-300 bg-white/80 pl-11 pr-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#1d5fa8]">
+    </div>
+  </section>
+
+  <!-- ================= Special Conditions ================= -->
+  <section class="mt-10">
+    <h2 class="font-extrabold text-[#1d5fa8]">Special Conditions</h2>
+    <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-4 max-w-2xl">
+      <label class="flex items-center gap-3 text-sm font-bold"><input type="checkbox" class="w-4 h-4 accent-[#1d5fa8]"> Climate Controlled</label>
+      <label class="flex items-center gap-3 text-sm font-bold"><input type="checkbox" class="w-4 h-4 accent-[#1d5fa8]"> 24/7 Access</label>
+      <label class="flex items-center gap-3 text-sm font-bold"><input type="checkbox" class="w-4 h-4 accent-[#1d5fa8]"> Security Monitoring</label>
+      <label class="flex items-center gap-3 text-sm font-bold"><input type="checkbox" class="w-4 h-4 accent-[#1d5fa8]"> Insurance Available</label>
+      <label class="flex items-center gap-3 text-sm font-bold"><input type="checkbox" class="w-4 h-4 accent-[#1d5fa8]"> Ground Floor Access</label>
+      <label class="flex items-center gap-3 text-sm font-bold"><input type="checkbox" class="w-4 h-4 accent-[#1d5fa8]"> Vehicle Access</label>
+    </div>
+  </section>
+
+  <!-- ================= Storage Preferences ================= -->
+  <section class="mt-10">
+    <h2 class="font-extrabold text-[#1d5fa8]">Storage Preferences</h2>
+
+    <div class="mt-4 grid grid-cols-1 md:grid-cols-3 gap-6">
+
+      <div class="pref-card">
+        <h3 class="font-extrabold">Storage Duration</h3>
+        <p class="text-xs text-slate-600">How long do you need storage?</p>
+        <div class="mt-4 flex flex-wrap gap-3" data-group>
+          <button class="opt">Short-term</button>
+          <button class="opt">Long-term</button>
+        </div>
+      </div>
+
+      <div class="pref-card">
+        <h3 class="font-extrabold">Preferred Location</h3>
+        <p class="text-xs text-slate-600">Where would you prefer your storage to be located?</p>
+        <input type="text" placeholder="Enter city or area..." class="dim mt-4">
+      </div>
+
+      <div class="pref-card">
+        <h3 class="font-extrabold">Required Space Size</h3>
+        <p class="text-xs text-slate-600">How much storage space do you need?</p>
+        <div class="mt-4 flex flex-wrap gap-3" data-group>
+          <button class="opt">Large</button>
+          <button class="opt">Small</button>
+          <button class="opt">Medium</button>
+        </div>
+      </div>
+
+      <div class="pref-card">
+        <h3 class="font-extrabold">Budget Range</h3>
+        <p class="text-xs text-slate-600">What is your estimated storage budget?</p>
+        <div class="mt-4 flex flex-wrap gap-3" data-group>
+          <button class="opt">Low</button>
+          <button class="opt">Medium</button>
+          <button class="opt">High</button>
+        </div>
+      </div>
+
+      <div class="pref-card">
+        <h3 class="font-extrabold">Pickup &amp; Delivery</h3>
+        <p class="text-xs text-slate-600">Do you need pickup or delivery services?</p>
+        <div class="mt-4 flex flex-wrap gap-3" data-group>
+          <button class="opt">Pickup</button>
+          <button class="opt">Delivery</button>
+          <button class="opt">Both</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= Back / Continue ================= -->
+  <div class="mt-10 flex items-center justify-between">
+    <button class="btn-primary">← Back</button>
+    <button class="btn-primary">Continue →</button>
+  </div>
+
+  <!-- ================= صورة المخزن ================= -->
+  <img src="images/0f02530f-d0a3-4aa0-a946-be2550bd982c.jpg" alt="Storage room with boxes, shelves and wrapped furniture" class="room-img mt-5">
+
+  <!-- ================= Need Help ================= -->
+  <section class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+    <div class="bg-white/70 border border-slate-300 rounded-2xl p-6 shadow-sm">
+      <h2 class="text-xl font-extrabold">Need Help?</h2>
+      <p class="mt-2 text-sm text-[#1d5fa8] font-semibold">Need assistance choosing the right storage space? Our support team is here to help.</p>
+      <a href="#" class="mt-6 inline-block font-extrabold hover:underline">Contact Support →</a>
+    </div>
+    <div class="flex items-center justify-center">
+      <img src="images/Gemini_Generated_Image_eau74deau74deau7.png" alt="Support team" class="support-img">
+    </div>
+  </section>
+
+  <!-- ================= Find Matching Results ================= -->
+  <div class="mt-12 flex justify-center">
+    <button class="btn-primary px-10">Find Matching Results</button>
+  </div>
+</main>
+
+<!-- ================= Footer ================= -->
+<footer class="bg-gradient-to-b from-[#1d5fa8] to-[#3a8bc8] text-white">
+  <div class="max-w-6xl mx-auto px-6 py-10 flex flex-col md:flex-row justify-between gap-8">
+    <div>
+      <img src="images/image-Photoroom (1).png" alt="SHARE" class="logo-footer">
+      <p class="mt-2 text-sm font-semibold">Smart storage solutions, made simple.</p>
+      <p class="mt-6 text-xs opacity-80">© 2026 S.H.A.R.E All rights reserved.</p>
+    </div>
+    <div class="flex gap-16 text-sm">
+      <ul class="space-y-2">
+        <li class="font-extrabold">Quick Links</li>
+        <li><a href="#" class="hover:underline">Contact Us</a></li>
+        <li><a href="#" class="hover:underline">Help Center</a></li>
+        <li><a href="#" class="hover:underline">FAQs</a></li>
+      </ul>
+      <ul class="space-y-2">
+        <li class="font-extrabold">Quick Links</li>
+        <li><a href="#" class="hover:underline">Home</a></li>
+        <li><a href="#" class="hover:underline">How It Works</a></li>
+        <li><a href="#" class="hover:underline">Find Storage</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // حساب الحجم
+  const h = document.getElementById('h'),
+        w = document.getElementById('w'),
+        l = document.getElementById('l'),
+        vol = document.getElementById('vol'),
+        manual = document.getElementById('manual');
+
+  function calc() {
+    const v = (h.value * w.value * l.value) / 1e6; // cm³ → m³
+    vol.textContent = v.toFixed(2) + ' m³';
+  }
+  [h, w, l].forEach(i => i.addEventListener('input', () => { calc(); manual.value = ''; }));
+  manual.addEventListener('input', () => {
+    if (manual.value) vol.textContent = Number(manual.value).toFixed(2) + ' m³';
+    else calc();
+  });
+
+  // اختيار واحد بس في كل مجموعة (Short-term / Low / Pickup ...)
+  document.querySelectorAll('[data-group]').forEach(group => {
+    group.querySelectorAll('.opt').forEach(btn => {
+      btn.addEventListener('click', () => {
+        group.querySelectorAll('.opt').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+  });
+</script>
+</body>
+</html>
